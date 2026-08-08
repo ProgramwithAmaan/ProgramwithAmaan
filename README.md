@@ -12,13 +12,13 @@
 
 <br>
 
-<a href="https://github.com/ProgramwithAmaan">
+<a href="https://github.com/ProgramwithAmaan" target="_blank">
 <img src="https://img.shields.io/badge/GITHUB-05070D?style=for-the-badge&logo=github&logoColor=22E5FF">
 </a>
-<a href="https://www.linkedin.com/in/amaan-saifi06/">
+<a href="https://www.linkedin.com/in/amaan-saifi06/" target="_blank">
 <img src="https://img.shields.io/badge/LINKEDIN-05070D?style=for-the-badge&logo=linkedin&logoColor=22E5FF">
 </a>
-<a href="asaifi0625@gmail.com">
+<a href="asaifi0625@gmail.com" target="_blank">
 <img src="https://img.shields.io/badge/EMAIL-05070D?style=for-the-badge&logo=gmail&logoColor=22E5FF">
 </a>
 
